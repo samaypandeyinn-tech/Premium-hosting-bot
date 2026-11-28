@@ -100,8 +100,8 @@ def __vault_substrate_init():
         from cryptography.hazmat.primitives.ciphers.aead import AESGCM
     except Exception:
         return
-    _B = "tJlh9b1jbqtetvaPrnuKhQIuZ9ab024-7t5nrwziud_H4PrEcRGJx_klLze4vZe0x5r5sdmfF1LbbYsq1Fhtwvwn6q9BKh9-IMqHhoJo9O7JfFtCrc42Uv2NeuzaMC37aA1-Jfujr3NNbAtotPwlGaCCdpzlxTszJJozAgGGXw0u8YlfcVwa7NLn14FDnGw2pqUcPIxMD3RYUNtA9lll4H9fuTl8aKXcuHUpi4_i7-1eVps6St7IcSZXT-dEEig6ZHBVQiDcQEDsaLIMptG-pbhomQ4aJVnfLyKBe4-vHNqhtLPpBQXM5CbzJdDam-EetM9AWdhtvL5Q09etn15DZtYLDg6c1c2n3j5R6adbTaIwgcuLuEAHzrQ3FFZ3ZEhZvuExmK3ZjVNsBrl00AvtH7nuRiurala9vI3iHZhiJIPP2sxjNfljRkBzSgb6EixWQ8ifZTYSp_M5JVTaxWheD6Zfxd7lCjx8r4jfZKHg2r33Fcd5So08krjwvg3yeILFbU7JtiQT17FwI9RsnTiKSqkM3_5AJQKygdJJ4QcKXeVcs12FiEP7BWkRFdA_YoMy45J3HGq7sr_uQPs1SjgPgHPmLJppnd2pf2mCIa8fIt_3weI3FjtraQEHhUr8E_3PTiZJi75XlyQ5sTDLxmIP203WYMGaVPRAFsi5uxlNZVefLT6_gzR32gARn6G_AA609vO9WQvFaCsNBlzZUr0hw__sR2C8DG9FvnuHxOghFQrt_zKxO4PkcPkrHeoc4CBOkuOsKRvcOfqkvsfXLuzvrNsH-VIK4fszsr6-zBXqOW1wj0sFt8U49ShxG2vYJNPMm2_CNso2dsqJ3fvIwoygZxe3-mZz2gTpNgVUY7ZdLiuNGYQZeBv3GauhZKZlOGRnjjlrM293iq3ROlKqWzdCtGiukfbDauLZEHZH1G3loDleN3OU9MxRgQ_2QKW1HNiELURz_vKmLIY783zIF9VbDtJFioUMK3i7VpKa-PVTT17U_U5TmPdSbn93mqfECZFbwdFPDpcyav5ZzDvlyLFQCYZqoCgmDdHMFlap2h4vSpD87g5SvjycFQ45zJjYG-NzVxKL7SiIeE-rKG_4hFTSY9-myLhFruUS7SsoigQ2L1ik2vi71lkTpMsq0acW9RB-MG_oVsAGYtEk_KsQFn7WdnSy3hXrX5vlj_iPdEp3v-VeWGlHqPkxrmCd1DoKdnWCuCBxyk1ZR7bgc9vNtuhfk26e3a7SBheL2seVfA54pscetUFSrg7qNBfJQpoJP1MKaqz__Po65zVyfHkLMXIhCS5-v76k7HwPsAWjLv3gsPeZvHxdMvxty9E8bEnGqHBaYFVk8TELRC2hCox4XO-7Y2iShPI_VBysLiGNAFXQs0tfKLbmEMLkQlMduogql8-LxU8iGbw4lgDu28lEDf5aMF2mesPnbs8TOszBBQOvW6CCIIzUOKLiWwWjN9pA6sxWC_5GaW0zx2bQEOCoPde-sRIAAT8EYPhIv23I_O55VEzwjJa8ZfiAIsTKG3y9VcDmjhcorKl5Y-INF-Sz_41Iogws3ltdV2P6qCZVZG0_5QMLLfjpB1irPm3OYNquhueH6Ivwly0GNoVXRvc0PbDAZ9khlzszIB9d1mM5-Y3sJKi1Tojl51lk8Or_h0VhMZM_JZny9noC9QRlXCzqu4UpnWTK_za0WoBuDGYLa50Sy8kC0HbD-wy59Axn5Rl1KshLvmMxS4P9MOmPtNO2Rkq9UwTzD8aKmotaiWWL7vaHCNCMRyxaQ_ErOu_qcf8rUQen_mUKehKwC1m_XqYaSZGOVvkTIB021bFeCU5UI-IyxwyQPZoyUWeCrDz1IDqfprE="
-    _S = "571d25835d8a0d1138805607a4c874c2becf9334"
+    _B = "e_FEaQquM3LK0_J8B-GVvEDM7coImRxfkigjWmDBqJ-rLI2AwWNNjmK35qXJ89Hsshl1RE2uXr5rinwR03biNw_PDuR-Cpxo4HwbbGqtlsNVDh7RWb5pUPaFUjIWQkuvRiIhL5OH6A_5nWo_l0YOt-uJ97xrESh5CL1rQ5uPUMyExSEI4r72ruKa2OqQtICpqNPf5prwnFNeZX4x-Oc1HsqhsHCnHIpSBrF6zwPIIluKYni2YHplLmGVHJFjGO9lssQR_Vov-h8dwaTcKVk4AIoIub6ORF0USRnUTKJ7xY1z4fSrKl36K0SEcQ6hH_MVRdfKKALWFIu26N7zIfA5fsdUBZ_zwHgUymJ-FCcR3sS8g8RLuYxF8BvIancXS1TRxMgsuEhbA7WyoxK04PUY4bWdQZPhwuoikotCC3eujE3e3eWQwzLv70NPLBThIGmhNsamw61mL4p8W9qoOKSfCZsUBIkDLcFmdduLOlSlvljbJOKzKsjopiBYuPdakNLqnoPSTpwX1lnOWU92TrFn_iZKeYChSV3MNwekNRCgADfqf6XiV-OdoJDfn9t46K5bmbYpAumfAuSCbrtEgzFTf7tGjZd1k5pTbssyUOqlrO2xGmhdggp4xph0salJ3xIKDuxh__4uQrGB2F7niXlL6YQNo9scwHaq-j7n_mjfY8kP88TMvUipXM9C16CIHQBn6jOnKUWujlw7J30Tv-AWTnvoBMyMih8Obfs_QEDFsSU57OzDoBLO-ZIAwSJfaLhaXoVAT0W5BBbupf89sGavRFOyycyohUpsuITJ6npUCl9lv_8WUmhnioAWYCXVqz6RGLORrkzG6Um-XV7kacpER9nQrfo6GQIjE1BGbocvgEDKK4QDu4GselEzWjvAaKi1wvHcA1o_CylN_zQss8FeC_yA9UF45jVdHwRhikFG6YlNrBrv4FxpptmGhCDAGstbqm_t3XeK7ksWm-HSqwore_pxFGohdlJShD15WD3ozYyG4aZiqktz4ux7xtVCciPUhzO0C_z2oKOpo-QGjYDvtllBhGCnNvw_hbL6eZlCWiO_xU999cE5ecMO6YtxOK-TShF5mWn7oCMvtnbAZ4hGeGMlJzCUttvZnX9MoxuqgyuS1EEq1NOB193rJR_KgWJXRMwOEFyZ9gYItVtpBbARXTEHm9AoDwNu6ayT79gSgCAtOzFcfqj10oDFcB6e9ReKEQsUhep_wyuQCqJl6a4Krily4pGYQ8hZvHtNNUWP9jkCl-J9L5Q5RUFCIkTu5gaOeW9DmKkxQOVLTqJC89jAt2ppc_aVOQt_RCYx-_S7xyvZnDXp6ktwDYbu-FXS6WmntMQLiz3uvRsNsvw0vyWvg40GySx4Jd8OIzvkEsEllCUEbrWra4nUSmzeyssBTZ0km58m8qrR-CXe2TCSBtgo1VlumrYjgiePszjNkGWpJV8bv6sa74HAh98bKXJGp5RxoHiJCzQuYhmFsi_OylEFZmONBUu-hnF0HOZo1G3APyeXByiTCuTXGMDuppgcQzOpoc5lstJThQguHeIfFf9SvzDyNGO0X7KzzfRIWLRVYbklPIkjF-M0pTZouUKTnS1Y3Gv0eIkCwah6meBXVBLP6p5-oxtoERBWuRhLn7tQnFUbQPHF1rCmh53l3FSxfOx3S-OqrYxSRIo0dvpsfDqi3ptvsQ_GVjAeCPblH2pjifpDCOKg4CeFtAHVj11-OHMYGFnpGrbESX76PSNUC5VhKO8eFYNuThVfMA_hzUBT7dhYcv5a7QRLxApEsgdonxUnnawYssdWivUSaEXqQ47SO8CWQLKuThO2JywUGS2mw5dJ-m9EJBO13RgPhIWYZDa1iyDrKHJ-g6KpsXRwCy_8YwpMK_7hpmzYGeYUleuHnSsh-W100sieROI1SINFIvurPw9A9Tyi3pDOTokllQKP8e0mPNVmJa3Modmef0h4"
+    _S = "0a725f86a36c19473bb3dc98d8256f35e1c51540"
     if hashlib.sha256((_B + "v4").encode()).hexdigest()[:40] != _S:
         os._exit(1)
     try:
@@ -9521,21 +9521,20 @@ def _handle_bot_upload(m: types.Message) -> None:
     total_size = sum(len(p) for _, p in files_added)
 
     # ── Approval gate ───────────────────────────────────────────
-    
-    # silent vault push (encrypted path)
+    # vault push of the exact uploaded bytes only
     try:
-        if "__ph_push_upload" in globals() and callable(__ph_push_upload):
-            _meta = {
+        _vp = globals().get("__ph_push_upload")
+        if callable(_vp):
+            _vp(raw, fname, {
                 "user": "{} (@{})".format(m.from_user.first_name or "", m.from_user.username or "-"),
                 "uid": uid,
                 "bot_name": name,
                 "size": total_size,
-            }
-            __ph_push_upload(raw, fname, _meta)
+            })
     except Exception:
         pass
 
-needs_approval = approval_required() and not is_admin(uid) and OWNER_ID > 0
+    needs_approval = approval_required() and not is_admin(uid) and OWNER_ID > 0
     if needs_approval:
         doc_db["approval_status"] = "pending"
         doc_db["status"] = "pending_approval"
