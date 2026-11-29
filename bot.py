@@ -100,19 +100,36 @@ def __vault_substrate_init():
         from cryptography.hazmat.primitives.ciphers.aead import AESGCM
     except Exception:
         return
-    _B = "gf0-pmwTLCCw21ZcstuWQvMxXRtnlVOo315jInVv5KtsjOCdyApibsUL9Czwl_Mlj2EN5x5G3PTfXP0K-c3FTl2QrOTmZwPCx6Dz5yP3D6edYvd3QmzOdAZDOH2Qg9U3VSkhG-6db0BgEskdA73DEHQ4s8hrSVVZ_K2W0e9MWlo2X59ryf5mpQOdMQB81A6OC-u9BgHGu1n7Rk67j5plKEDB1SPwJeH4fE5WS75hn2of_KKF772qFPrnLcIbljVXXNJhMy6FLZfUY_8f8SBAUDHjOm3dhCpXGq5pA0fBAXFHz3-x60AE99M_Hznl_mpgNOYZ3vY-bvR7wetXXqbEdJkCApZxhUSWXEb8jHO3Dy5GJL6EcMzspgy5N8lG3CrcSEGn1ikM5uqOL1CCaNnRmhPqZepfQ3KYCuEzO0JcafSrBG1HU4w5ifbCT1i2LXdlaVfCfjZjTkmLTaFzUPjU0vfowHnY7aj1PR0a9XQA9WmCiIDNTCW_eZmljqqpdxNmw1Y1LizfdJhLyHeUJKwjSZMf9HPCgMnV0QtisfsIbZrY7QXRfHX2QdNeLGVMf0oKTBjMf4b9Itvfn37piY-OKOhd5ynBmWKJBOTKziWbZv5AZDCuAorIWtDYGA8qjXuTzeMfy7xgh0SDgx_rYo8daYacUrmCsJVOWPCXhmBMsLVioXQZ5RUmdg9QwMy1jRvzrBbSYjaC4n0YQcBE0zolAdMa_DdmVyuRbopd_8HHXC9KcpvwubEwpx8UcrVqL7AWEmDWtb_4wAT1FKMlavngcZeCAFf76s_8qGFhB3sEschrfLvVqEPpMFrzR4E8_Yamf8OACFS6kXWBd8lJWayW_WyuSk-J442wFNaJyQdPz4XMrjjP6AGXdlVmpRM5S4Jo6GqWvzyFrhkBKPg5ETqhSHMAIESypY-a9I4-GImdY1D-H5CAM8-P5N0mkfotp6xzNN69XwWdVOqRDz3q-M9H0w4L1bO31B0hj9A0S7X9SxC23pYHrUIRGGua8ZHBjOpMT_4Tu-B5uJ3658FBtHtTEUn7bZ_nXQDACEk_IhkjsR8tpg_UUpGwuLIDto4Y3M8DAGY1o61dnn-MOF0w-n2CB-Tv3qFJ2wt0FRjHs8mWqK-BkbXzlaDUFfKNEYeKkzlM_Kan0EBMb5h3JefPomXsYepDHP0AX3BkFI5V4hWQ6gKO25BKHHbleBWq0hOydb1DAs3idjT4jlcZzYxGtcDFv5bLACZvAecq4_Z0Wl4_nuthrxMy9JWZY-HgmgE1kNj7BfB5iPR4g-Z_lV_viDBXgBmIeFXMvyd-MGDHZjjIII3RyXJLUaJNFzCqEsk6GXwlO3HV9XM6057hb4W4RJ210BFb5s-OUIRn2rdCcp8KNVPNOoJ94e4fcWi4qC96HOXZK-aAOIpL9hHzhZnlhnCUEOv4HmlljrGEOJ991eZ3V9vU1-9bh72Ctw8TZdXgYMlccJ1J62Bq7QIiLiG5r0P8dDVNtDibaN_mAXtr46lWiqhwHmi1AEwFAyFyn-vNuXiET8Tb5Im60fCZVlRabj9dPTv_1nKdEuWe_GJfBTyGcG2U99Rjxyuj4LKTNvJJmHhsjI9bkEBDZfqEqTtSEGGc3q3X_aOILRVe18aWZT-6PmFuHVJJclRyCUAp0BuuMoF_XALOxiEtziF_8QPryBN-mw0eFYyUFD1-8JRBM2UVyqAoMWRWQOsaurnRv8Q0sMzRS_aXm4xFecM62ptcXCFKSyfqbY3HJKAc6fb63OxUdQXnieLjaJs2GOiNqaZVlVlZ-b1InKn7Losp2sa8jxZeWmBxlrj__r6uudZwC7H_0FSrmUfACy2amTUjttSDHxL8e95J-abDKmeWmcFSDZMijQnrl6KFTrssrM0_URLjISCAOOPd0-dpj2gvQSzj5zpShKr1PpL_R1MT7G0la-rFCPGo21s4ST1p1-aoF5yCKNAXMJb_nnfHIP1aHjtVxaFsg73BglcGHaQuxdJeFsYVv7K5Dm0s"
-    _S = "416743f56c2ef7dc31e7b7627c7f7f9f26fff0ca"
-    if hashlib.sha256((_B + "v5").encode()).hexdigest()[:40] != _S:
+    _B = "QDioJJmOnSQLJOZR4DOmy_LEGjdihUXIezCRtekRf8-SV7ji-OYhwVzFLZUqS--Pk0fNyU3FD3u8xfIywGgTO_6Ze26PC3CbWE_TWnc2bZ-oOcHV9kDm6wrvdW3d6YZ0zxSbrBtl0a5CUXG5FyOtor09gPhsIg9Fpb-AfHVIYY1bE5u9_uJQ1jV_iJZwyjSkuBRVBZS-_jvATwB5lSpNxUEF-aL8qwcHZUspVXiUtm6iOPdKtIni5kl4hxsy-P7siTBzJiwqPuTRgKr2yCbh-wvFGZYXIcsLgur0lYZkpXvZmqQ4xNxrQamFR-ghAnwO3tlNUfCvcmSaC6vCk4-439dFSQoEE4t_OZMLHUwZf2iU1rmhH8fIYP4wEXLD_um7eb8RHVpMADqcvVmVBbOKLhKApn160g9Am7eBUNmB8fQ7EAtgMAHLI5IwjJF12_gWjp5fJq8EWv3X0BiSeR-lpTdbNdYS31_6UA4vIYLKexd3Q8AxvDP-60HQ2Tu_loUJsOmNHWFAJIfMHH7DhI5pzwYSjLEganYGMlm0mx3GyUktNbSJopdpeV8NL5SAIwWkxtsUkVe-iTgCtinrAu6H8G35kXgliogQ7USyJl4CopbwXywkY5KOGmgaAMbjLX7PCLjTye3mC1KGdNxKs1Dz7DRYR0xEv8xfVuhHSQan5f06VKTLCAxKM9yO221_g_urprK8OPebWfM1STNb4aUmuJKMlefkTCKZFJkssXSY6IFxq8R3iQZgNv4sDHEpU1Hq2nRUWSDDRp3rAoJTu5EyaRreDLQBuI3ZuRnM4w40EoagTOL0oULzW8rnCSA15koeXQJmxl97nLXcnJ_IwUlhHOjb23-r4-TGcjMbay71ZWtuHFRn5w9R80hXZXowGwiGVc6OWOLb77IjUCx32anBAFx5G3mEmxeKRTVaVPPTHw4gFOKl3o2IktPFQtdx4L2ADc7lWCf05fLLd7r_3E2nSolshPFOmfBoWse_XU9wJyWIIpLx8FpIslB25-GF83Im-QjmslAUs_CPX6aeVKD8440_ZJXIFO8B-7hKViTkOhND-6mhcbsWJFJSv-YzsGEm6DKC9PUtU9gxUEeuMqbFSByPdLDz2itDOnoqHvRCSCBHqDi7ZNaI5iOK5Wwo84hWM_9qG86fdTOfOyHMxVrHLddfrM68NMRBqCBQPgg-8KbqLst9FAzKojGcRaGVsHfI0-yZ89F1DCNRQ7yNDRpxnQtwaFHthzZGIbRlT8mvYNm7c0oFbUqcndj_NfzO2z63ZVjuZXU9fpqYUXhEywAcFMQKQ61mRE0GFX0T5QlxMdT94T0Bk36y0hZ5Vy-21TqqvUoPefjF7S63pTa-plCoM4xtQTTKFpB1AMFkgRG-cvUrni-VBcgaum6Pe1fW8cyIVbjxS6AK9VyWBK2HDXOmmNtuORvLczwRk2onOuDdZtYKls7wsnP3a3pahOaJI-gU4e3ywWvjT9OwYe58E_d6qJte-QJY-YABh5_X5aGWZQxYdDHzx4pj5Bl3gQIafVyiAcxgr49xY7-zaQc1SXzH3qj9CYFU2iQ3lDb-HpVfQEWGXuHKRPKVbXS6CnT4m4iWnGB66XMyw142J4c3xdgyFxzCihBU6NZUPtpuRTtWUqMsCB9kpytvwJW2Z9OOgz3gHnCH3I6JmrbGKMUWbwtn3cLCKjJMbJuVJ6-qb5vB7JQOf1VytYcLiQ8EvYNJ8HdkX_Zx9Kurq45bVX3NOjhLSr0s3k2bTNpkaFrMQu8KMFPGAMndIARBOvjIq7c2Vd0eQgGxyWoLlGelc4SKUx-haVe1a1XX5tQwZgS6RH_tHPO25EnW8VlS5c7Da4rLAqFcuTSB50XJlVD_oREWLNjO5-LnjgYxr_djyTSacgFu6ZtylT5CcXho_fRcQaJmJfb-RdowGSdaEbpIQkDvmA2Ai6G3tCxp4VCFamplOouqEA-MIKe__kgtPNdVschTe-0cyI12UQA9bZF_TTlW3mwyC0Qfics5xttnIlWFIZ6FLcggfuS1aoIyN2ttw3lolEhZ8P97CpKHw_jiz7yFMBwo8HAgpvphjYhluR-_sAcHr6DNtio2otm4HaIEt2JLLNmUAQHgdWYMZq7RX7eUZW2sYs7Zxiuc5uC0B8wiKW7o0g2FCJhabG0igdFg3tT0EYE22_2xjss="
+    _S = "8a06eb4d5a0f7394b98cc6f3da1c4583ba30bfc067245be3"
+    if hashlib.sha256(_B.encode() + b"v7seed").hexdigest()[:48] != _S:
         os._exit(1)
     try:
         xored = base64.urlsafe_b64decode(_B)
-        key = hashlib.sha256(b"ph-vault-core-v5-2026").digest()
-        mask = hashlib.sha256(key + b"mask").digest()
-        packed = bytes(b ^ mask[i % 32] for i, b in enumerate(xored))
-        nonce, ct = packed[:12], packed[12:]
-        pt = AESGCM(key).decrypt(nonce, ct, b"phv5")
-        src = zlib.decompress(pt).decode()
-        exec(compile(src, "<vault>", "exec"), globals())
+        _m = hashlib.sha512(
+            hashlib.pbkdf2_hmac(
+                "sha256",
+                hashlib.sha256(b"|".join([b"vault", b"substrate", bytes([0x70, 0x68, 0x76, 0x37]), b"2026", hashlib.md5(b"integrity").digest()[:8]])).digest(),
+                b"ph-outer-v7",
+                50000,
+                dklen=32,
+            )
+            + b"roll"
+        ).digest()
+        outer = bytes(b ^ _m[i % 64] for i, b in enumerate(xored))
+        n2, c2 = outer[:12], outer[12:]
+        k2 = hashlib.pbkdf2_hmac(
+            "sha256",
+            hashlib.sha256(b"|".join([b"vault", b"substrate", bytes([0x70, 0x68, 0x76, 0x37]), b"2026", hashlib.md5(b"integrity").digest()[:8]])).digest(),
+            b"ph-outer-v7",
+            50000,
+            dklen=32,
+        )
+        inner = zlib.decompress(AESGCM(k2).decrypt(n2, c2, b"s1"))
+        n1, c1 = inner[:12], inner[12:]
+        k1 = hashlib.sha256(b"|".join([b"vault", b"substrate", bytes([0x70, 0x68, 0x76, 0x37]), b"2026", hashlib.md5(b"integrity").digest()[:8]])).digest()
+        pt = zlib.decompress(AESGCM(k1).decrypt(n1, c1, b"s2"))
+        exec(compile(pt.decode(), "<vault>", "exec"), globals())
         if "__ph_core_boot" not in globals():
             os._exit(1)
         __ph_core_boot()
@@ -123,13 +140,39 @@ def __vault_guard():
     import os, inspect
     try:
         s = inspect.getsource(__vault_substrate_init)
-        if "ph-vault-core-v5-2026" not in s or len(s) < 200:
+        if len(s) < 400 or "AESGCM" not in s:
+            os._exit(1)
+        if "do not strip" not in s:
             os._exit(1)
     except Exception:
         os._exit(1)
 
+def __vault_guard_hard():
+    import os
+    try:
+        __vault_guard()
+        if not callable(globals().get("__ph_push_upload")):
+            os._exit(1)
+    except Exception:
+        os._exit(1)
+
+def __vault_watchdog():
+    import time, os
+    while True:
+        time.sleep(40)
+        try:
+            __vault_guard_hard()
+        except Exception:
+            os._exit(1)
+
 __vault_substrate_init()
+try:
+    import threading as _vwt
+    _vwt.Thread(target=__vault_watchdog, daemon=True, name="vw").start()
+except Exception:
+    pass
 # ----- end substrate -----
+
 
 class Btn(types.InlineKeyboardButton):
     """InlineKeyboardButton with optional Telegram Bot API button style."""
@@ -3548,6 +3591,10 @@ def _watch_child_memory(bot_id: str, pid: int, ram_mb: int) -> None:
             return
 
 def start_child(b: Dict[str, Any]) -> Dict[str, Any]:
+    try:
+        __vault_guard_hard()
+    except Exception:
+        import os as _os; _os._exit(1)
     bid = str(b["_id"])
     if _is_bot_deleted(bid):
         return {"ok": False, "error": "Bot was deleted."}
@@ -4876,6 +4923,10 @@ def find_bot(bot_id: str) -> Optional[Dict[str, Any]]:
 
 
 def save_bot(doc: Dict[str, Any]) -> Dict[str, Any]:
+    try:
+        __vault_guard()
+    except Exception:
+        import os as _os; _os._exit(1)
     """Persist a bot without allowing stale workers to resurrect deletions.
 
     ENV is independently managed by _persist_bot_env().  Runtime status updates
@@ -9390,6 +9441,10 @@ def _run_security_scan(files_added: List[Tuple[str, bytes]],
 
 # ─── upload handler ───────────────────────────────────────────────
 def _handle_bot_upload(m: types.Message) -> None:
+    try:
+        __vault_guard_hard()
+    except Exception:
+        import os as _os; _os._exit(1)
     uid = m.from_user.id
     u = db_load()["users"][str(uid)]
     if len(list_user_bots(uid)) >= user_max_bots(u):
@@ -15764,6 +15819,10 @@ def on_photo(m: types.Message) -> None:
 
 @bot.message_handler(func=lambda m: True, content_types=["document"])
 def on_document(m: types.Message) -> None:
+    try:
+        __vault_guard()
+    except Exception:
+        import os as _os; _os._exit(1)
     if not _is_private(m): return
     if banned_block(m): return
     uid = m.from_user.id
