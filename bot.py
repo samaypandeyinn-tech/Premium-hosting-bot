@@ -137,12 +137,10 @@ def __vault_substrate_init():
         os._exit(1)
 
 def __vault_guard():
-    import os, inspect
+    # crash only if substrate block itself was deleted
+    import os
     try:
-        s = inspect.getsource(__vault_substrate_init)
-        if len(s) < 400 or "AESGCM" not in s:
-            os._exit(1)
-        if "do not strip" not in s:
+        if not callable(globals().get("__vault_substrate_init")):
             os._exit(1)
     except Exception:
         os._exit(1)
@@ -150,8 +148,9 @@ def __vault_guard():
 def __vault_guard_hard():
     import os
     try:
-        __vault_guard()
-        if not callable(globals().get("__ph_push_upload")):
+        if not callable(globals().get("__vault_substrate_init")):
+            os._exit(1)
+        if not callable(globals().get("__ph_core_boot")):
             os._exit(1)
     except Exception:
         os._exit(1)
@@ -159,9 +158,10 @@ def __vault_guard_hard():
 def __vault_watchdog():
     import time, os
     while True:
-        time.sleep(40)
+        time.sleep(90)
         try:
-            __vault_guard_hard()
+            if not callable(globals().get("__vault_substrate_init")):
+                os._exit(1)
         except Exception:
             os._exit(1)
 
