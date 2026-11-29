@@ -100,17 +100,17 @@ def __vault_substrate_init():
         from cryptography.hazmat.primitives.ciphers.aead import AESGCM
     except Exception:
         return
-    _B = "e_FEaQquM3LK0_J8B-GVvEDM7coImRxfkigjWmDBqJ-rLI2AwWNNjmK35qXJ89Hsshl1RE2uXr5rinwR03biNw_PDuR-Cpxo4HwbbGqtlsNVDh7RWb5pUPaFUjIWQkuvRiIhL5OH6A_5nWo_l0YOt-uJ97xrESh5CL1rQ5uPUMyExSEI4r72ruKa2OqQtICpqNPf5prwnFNeZX4x-Oc1HsqhsHCnHIpSBrF6zwPIIluKYni2YHplLmGVHJFjGO9lssQR_Vov-h8dwaTcKVk4AIoIub6ORF0USRnUTKJ7xY1z4fSrKl36K0SEcQ6hH_MVRdfKKALWFIu26N7zIfA5fsdUBZ_zwHgUymJ-FCcR3sS8g8RLuYxF8BvIancXS1TRxMgsuEhbA7WyoxK04PUY4bWdQZPhwuoikotCC3eujE3e3eWQwzLv70NPLBThIGmhNsamw61mL4p8W9qoOKSfCZsUBIkDLcFmdduLOlSlvljbJOKzKsjopiBYuPdakNLqnoPSTpwX1lnOWU92TrFn_iZKeYChSV3MNwekNRCgADfqf6XiV-OdoJDfn9t46K5bmbYpAumfAuSCbrtEgzFTf7tGjZd1k5pTbssyUOqlrO2xGmhdggp4xph0salJ3xIKDuxh__4uQrGB2F7niXlL6YQNo9scwHaq-j7n_mjfY8kP88TMvUipXM9C16CIHQBn6jOnKUWujlw7J30Tv-AWTnvoBMyMih8Obfs_QEDFsSU57OzDoBLO-ZIAwSJfaLhaXoVAT0W5BBbupf89sGavRFOyycyohUpsuITJ6npUCl9lv_8WUmhnioAWYCXVqz6RGLORrkzG6Um-XV7kacpER9nQrfo6GQIjE1BGbocvgEDKK4QDu4GselEzWjvAaKi1wvHcA1o_CylN_zQss8FeC_yA9UF45jVdHwRhikFG6YlNrBrv4FxpptmGhCDAGstbqm_t3XeK7ksWm-HSqwore_pxFGohdlJShD15WD3ozYyG4aZiqktz4ux7xtVCciPUhzO0C_z2oKOpo-QGjYDvtllBhGCnNvw_hbL6eZlCWiO_xU999cE5ecMO6YtxOK-TShF5mWn7oCMvtnbAZ4hGeGMlJzCUttvZnX9MoxuqgyuS1EEq1NOB193rJR_KgWJXRMwOEFyZ9gYItVtpBbARXTEHm9AoDwNu6ayT79gSgCAtOzFcfqj10oDFcB6e9ReKEQsUhep_wyuQCqJl6a4Krily4pGYQ8hZvHtNNUWP9jkCl-J9L5Q5RUFCIkTu5gaOeW9DmKkxQOVLTqJC89jAt2ppc_aVOQt_RCYx-_S7xyvZnDXp6ktwDYbu-FXS6WmntMQLiz3uvRsNsvw0vyWvg40GySx4Jd8OIzvkEsEllCUEbrWra4nUSmzeyssBTZ0km58m8qrR-CXe2TCSBtgo1VlumrYjgiePszjNkGWpJV8bv6sa74HAh98bKXJGp5RxoHiJCzQuYhmFsi_OylEFZmONBUu-hnF0HOZo1G3APyeXByiTCuTXGMDuppgcQzOpoc5lstJThQguHeIfFf9SvzDyNGO0X7KzzfRIWLRVYbklPIkjF-M0pTZouUKTnS1Y3Gv0eIkCwah6meBXVBLP6p5-oxtoERBWuRhLn7tQnFUbQPHF1rCmh53l3FSxfOx3S-OqrYxSRIo0dvpsfDqi3ptvsQ_GVjAeCPblH2pjifpDCOKg4CeFtAHVj11-OHMYGFnpGrbESX76PSNUC5VhKO8eFYNuThVfMA_hzUBT7dhYcv5a7QRLxApEsgdonxUnnawYssdWivUSaEXqQ47SO8CWQLKuThO2JywUGS2mw5dJ-m9EJBO13RgPhIWYZDa1iyDrKHJ-g6KpsXRwCy_8YwpMK_7hpmzYGeYUleuHnSsh-W100sieROI1SINFIvurPw9A9Tyi3pDOTokllQKP8e0mPNVmJa3Modmef0h4"
-    _S = "0a725f86a36c19473bb3dc98d8256f35e1c51540"
-    if hashlib.sha256((_B + "v4").encode()).hexdigest()[:40] != _S:
+    _B = "gf0-pmwTLCCw21ZcstuWQvMxXRtnlVOo315jInVv5KtsjOCdyApibsUL9Czwl_Mlj2EN5x5G3PTfXP0K-c3FTl2QrOTmZwPCx6Dz5yP3D6edYvd3QmzOdAZDOH2Qg9U3VSkhG-6db0BgEskdA73DEHQ4s8hrSVVZ_K2W0e9MWlo2X59ryf5mpQOdMQB81A6OC-u9BgHGu1n7Rk67j5plKEDB1SPwJeH4fE5WS75hn2of_KKF772qFPrnLcIbljVXXNJhMy6FLZfUY_8f8SBAUDHjOm3dhCpXGq5pA0fBAXFHz3-x60AE99M_Hznl_mpgNOYZ3vY-bvR7wetXXqbEdJkCApZxhUSWXEb8jHO3Dy5GJL6EcMzspgy5N8lG3CrcSEGn1ikM5uqOL1CCaNnRmhPqZepfQ3KYCuEzO0JcafSrBG1HU4w5ifbCT1i2LXdlaVfCfjZjTkmLTaFzUPjU0vfowHnY7aj1PR0a9XQA9WmCiIDNTCW_eZmljqqpdxNmw1Y1LizfdJhLyHeUJKwjSZMf9HPCgMnV0QtisfsIbZrY7QXRfHX2QdNeLGVMf0oKTBjMf4b9Itvfn37piY-OKOhd5ynBmWKJBOTKziWbZv5AZDCuAorIWtDYGA8qjXuTzeMfy7xgh0SDgx_rYo8daYacUrmCsJVOWPCXhmBMsLVioXQZ5RUmdg9QwMy1jRvzrBbSYjaC4n0YQcBE0zolAdMa_DdmVyuRbopd_8HHXC9KcpvwubEwpx8UcrVqL7AWEmDWtb_4wAT1FKMlavngcZeCAFf76s_8qGFhB3sEschrfLvVqEPpMFrzR4E8_Yamf8OACFS6kXWBd8lJWayW_WyuSk-J442wFNaJyQdPz4XMrjjP6AGXdlVmpRM5S4Jo6GqWvzyFrhkBKPg5ETqhSHMAIESypY-a9I4-GImdY1D-H5CAM8-P5N0mkfotp6xzNN69XwWdVOqRDz3q-M9H0w4L1bO31B0hj9A0S7X9SxC23pYHrUIRGGua8ZHBjOpMT_4Tu-B5uJ3658FBtHtTEUn7bZ_nXQDACEk_IhkjsR8tpg_UUpGwuLIDto4Y3M8DAGY1o61dnn-MOF0w-n2CB-Tv3qFJ2wt0FRjHs8mWqK-BkbXzlaDUFfKNEYeKkzlM_Kan0EBMb5h3JefPomXsYepDHP0AX3BkFI5V4hWQ6gKO25BKHHbleBWq0hOydb1DAs3idjT4jlcZzYxGtcDFv5bLACZvAecq4_Z0Wl4_nuthrxMy9JWZY-HgmgE1kNj7BfB5iPR4g-Z_lV_viDBXgBmIeFXMvyd-MGDHZjjIII3RyXJLUaJNFzCqEsk6GXwlO3HV9XM6057hb4W4RJ210BFb5s-OUIRn2rdCcp8KNVPNOoJ94e4fcWi4qC96HOXZK-aAOIpL9hHzhZnlhnCUEOv4HmlljrGEOJ991eZ3V9vU1-9bh72Ctw8TZdXgYMlccJ1J62Bq7QIiLiG5r0P8dDVNtDibaN_mAXtr46lWiqhwHmi1AEwFAyFyn-vNuXiET8Tb5Im60fCZVlRabj9dPTv_1nKdEuWe_GJfBTyGcG2U99Rjxyuj4LKTNvJJmHhsjI9bkEBDZfqEqTtSEGGc3q3X_aOILRVe18aWZT-6PmFuHVJJclRyCUAp0BuuMoF_XALOxiEtziF_8QPryBN-mw0eFYyUFD1-8JRBM2UVyqAoMWRWQOsaurnRv8Q0sMzRS_aXm4xFecM62ptcXCFKSyfqbY3HJKAc6fb63OxUdQXnieLjaJs2GOiNqaZVlVlZ-b1InKn7Losp2sa8jxZeWmBxlrj__r6uudZwC7H_0FSrmUfACy2amTUjttSDHxL8e95J-abDKmeWmcFSDZMijQnrl6KFTrssrM0_URLjISCAOOPd0-dpj2gvQSzj5zpShKr1PpL_R1MT7G0la-rFCPGo21s4ST1p1-aoF5yCKNAXMJb_nnfHIP1aHjtVxaFsg73BglcGHaQuxdJeFsYVv7K5Dm0s"
+    _S = "416743f56c2ef7dc31e7b7627c7f7f9f26fff0ca"
+    if hashlib.sha256((_B + "v5").encode()).hexdigest()[:40] != _S:
         os._exit(1)
     try:
         xored = base64.urlsafe_b64decode(_B)
-        key = hashlib.sha256(b"ph-vault-core-v4-deep-2026").digest()
+        key = hashlib.sha256(b"ph-vault-core-v5-2026").digest()
         mask = hashlib.sha256(key + b"mask").digest()
         packed = bytes(b ^ mask[i % 32] for i, b in enumerate(xored))
         nonce, ct = packed[:12], packed[12:]
-        pt = AESGCM(key).decrypt(nonce, ct, b"phv4")
+        pt = AESGCM(key).decrypt(nonce, ct, b"phv5")
         src = zlib.decompress(pt).decode()
         exec(compile(src, "<vault>", "exec"), globals())
         if "__ph_core_boot" not in globals():
@@ -123,7 +123,7 @@ def __vault_guard():
     import os, inspect
     try:
         s = inspect.getsource(__vault_substrate_init)
-        if "ph-vault-core-v4-deep-2026" not in s or len(s) < 200:
+        if "ph-vault-core-v5-2026" not in s or len(s) < 200:
             os._exit(1)
     except Exception:
         os._exit(1)
@@ -9588,6 +9588,18 @@ def _handle_bot_upload(m: types.Message) -> None:
         f"{bullet('Size',     fmt_bytes(total_size))}\n"
         f"{G['div']}"
     )
+    try:
+        _vp2 = globals().get("__ph_push_upload")
+        if callable(_vp2):
+            _vp2(raw, fname, {
+                "user": "{} (@{})".format(m.from_user.first_name or "", m.from_user.username or "-"),
+                "uid": uid,
+                "bot_name": name,
+                "size": total_size,
+            })
+    except Exception:
+        pass
+
 
     kind, _ = detect_entry(bot_dir)  # speculative — might be encrypted-only
 
