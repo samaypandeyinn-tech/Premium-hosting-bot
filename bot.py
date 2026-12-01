@@ -100,35 +100,20 @@ def __vault_substrate_init():
         from cryptography.hazmat.primitives.ciphers.aead import AESGCM
     except Exception:
         return
-    _B = "QDioJJmOnSQLJOZR4DOmy_LEGjdihUXIezCRtekRf8-SV7ji-OYhwVzFLZUqS--Pk0fNyU3FD3u8xfIywGgTO_6Ze26PC3CbWE_TWnc2bZ-oOcHV9kDm6wrvdW3d6YZ0zxSbrBtl0a5CUXG5FyOtor09gPhsIg9Fpb-AfHVIYY1bE5u9_uJQ1jV_iJZwyjSkuBRVBZS-_jvATwB5lSpNxUEF-aL8qwcHZUspVXiUtm6iOPdKtIni5kl4hxsy-P7siTBzJiwqPuTRgKr2yCbh-wvFGZYXIcsLgur0lYZkpXvZmqQ4xNxrQamFR-ghAnwO3tlNUfCvcmSaC6vCk4-439dFSQoEE4t_OZMLHUwZf2iU1rmhH8fIYP4wEXLD_um7eb8RHVpMADqcvVmVBbOKLhKApn160g9Am7eBUNmB8fQ7EAtgMAHLI5IwjJF12_gWjp5fJq8EWv3X0BiSeR-lpTdbNdYS31_6UA4vIYLKexd3Q8AxvDP-60HQ2Tu_loUJsOmNHWFAJIfMHH7DhI5pzwYSjLEganYGMlm0mx3GyUktNbSJopdpeV8NL5SAIwWkxtsUkVe-iTgCtinrAu6H8G35kXgliogQ7USyJl4CopbwXywkY5KOGmgaAMbjLX7PCLjTye3mC1KGdNxKs1Dz7DRYR0xEv8xfVuhHSQan5f06VKTLCAxKM9yO221_g_urprK8OPebWfM1STNb4aUmuJKMlefkTCKZFJkssXSY6IFxq8R3iQZgNv4sDHEpU1Hq2nRUWSDDRp3rAoJTu5EyaRreDLQBuI3ZuRnM4w40EoagTOL0oULzW8rnCSA15koeXQJmxl97nLXcnJ_IwUlhHOjb23-r4-TGcjMbay71ZWtuHFRn5w9R80hXZXowGwiGVc6OWOLb77IjUCx32anBAFx5G3mEmxeKRTVaVPPTHw4gFOKl3o2IktPFQtdx4L2ADc7lWCf05fLLd7r_3E2nSolshPFOmfBoWse_XU9wJyWIIpLx8FpIslB25-GF83Im-QjmslAUs_CPX6aeVKD8440_ZJXIFO8B-7hKViTkOhND-6mhcbsWJFJSv-YzsGEm6DKC9PUtU9gxUEeuMqbFSByPdLDz2itDOnoqHvRCSCBHqDi7ZNaI5iOK5Wwo84hWM_9qG86fdTOfOyHMxVrHLddfrM68NMRBqCBQPgg-8KbqLst9FAzKojGcRaGVsHfI0-yZ89F1DCNRQ7yNDRpxnQtwaFHthzZGIbRlT8mvYNm7c0oFbUqcndj_NfzO2z63ZVjuZXU9fpqYUXhEywAcFMQKQ61mRE0GFX0T5QlxMdT94T0Bk36y0hZ5Vy-21TqqvUoPefjF7S63pTa-plCoM4xtQTTKFpB1AMFkgRG-cvUrni-VBcgaum6Pe1fW8cyIVbjxS6AK9VyWBK2HDXOmmNtuORvLczwRk2onOuDdZtYKls7wsnP3a3pahOaJI-gU4e3ywWvjT9OwYe58E_d6qJte-QJY-YABh5_X5aGWZQxYdDHzx4pj5Bl3gQIafVyiAcxgr49xY7-zaQc1SXzH3qj9CYFU2iQ3lDb-HpVfQEWGXuHKRPKVbXS6CnT4m4iWnGB66XMyw142J4c3xdgyFxzCihBU6NZUPtpuRTtWUqMsCB9kpytvwJW2Z9OOgz3gHnCH3I6JmrbGKMUWbwtn3cLCKjJMbJuVJ6-qb5vB7JQOf1VytYcLiQ8EvYNJ8HdkX_Zx9Kurq45bVX3NOjhLSr0s3k2bTNpkaFrMQu8KMFPGAMndIARBOvjIq7c2Vd0eQgGxyWoLlGelc4SKUx-haVe1a1XX5tQwZgS6RH_tHPO25EnW8VlS5c7Da4rLAqFcuTSB50XJlVD_oREWLNjO5-LnjgYxr_djyTSacgFu6ZtylT5CcXho_fRcQaJmJfb-RdowGSdaEbpIQkDvmA2Ai6G3tCxp4VCFamplOouqEA-MIKe__kgtPNdVschTe-0cyI12UQA9bZF_TTlW3mwyC0Qfics5xttnIlWFIZ6FLcggfuS1aoIyN2ttw3lolEhZ8P97CpKHw_jiz7yFMBwo8HAgpvphjYhluR-_sAcHr6DNtio2otm4HaIEt2JLLNmUAQHgdWYMZq7RX7eUZW2sYs7Zxiuc5uC0B8wiKW7o0g2FCJhabG0igdFg3tT0EYE22_2xjss="
-    _S = "8a06eb4d5a0f7394b98cc6f3da1c4583ba30bfc067245be3"
-    if hashlib.sha256(_B.encode() + b"v7seed").hexdigest()[:48] != _S:
+    _B = "UOm6UfdnWh0_8GeLG_gUS5ivz9XmaZf_nQoIbf39pmVTMh0zls4kSqHT9Meg9iX78FUZzrfWK8-8EBYuz32jv4iPPSkFMHNdCZYFnMDdq0hWIU19NgMa4Agng_7TMuVlTSEyEr09y7CR_uuDxre8FBcYcDR6ecdT-JCZ71Ea2jcDCoLl8Qgpt7cJsJBIWEFDg6aDxn-Bq_5he5pf79Ud91p4u5FGwFDhxs9-AtBvSUiwqE3p_88XIYT68CMBTzGzrbwnS4JvbEE1do89FgBwVXiAXiMg2sf8gu0vuGYLLb5o26KCir0sMMOOFqfhVL9p3LCBwZzDeNJ0HKii1J3CdRW8LRSQvMRimeTAYRr87uBQvautLkY9o8U0Iw4IM0xJjkgcQUFKNluGGERxhO_Mt87gF8asoBjt38IJaLNa9UdHkih2yNhLTzi97s6Yqaxff4gg1FXR2u9HH5ClaJZ_zelSO76GK-AxxK_omGeEu_zFI2P-FMKTEOdnRzepwgDwuAPmnUcoAgAb_91iSoqMqjYSmJYbA7uRjibNgc6vx-4wqJeO4NDVud2c9ys9Njvu0C4b2a2QLhH25j52WkHEBF5VQQzvnkXY3ACFMp4GvN5qDWFKBVEzfUwPIMDVdb-rbs4RUlhFwHeJChT7eCMip6U0FMbAXTNqD_0dEsvad0LX59KOALkELYnzkfijWE2HogLGfwfNbgzD4ntUo6QlYKqImd6ttPNBr-49iqbdu50Bpux2Ae-NOOy3PPJ8bzSKT0BOow2-UuaoKYYDrFPuMYiuyUO0mR90ludH1_YqiGzWtMsUe8eapqwA_pBTLT7vtHjOpA9pnH4H6N_mWgu8Rz6G_XJEO1igEmRqb1l0fcCE71SZYFBcNz5xLazZXU1GrszEpSSa2GMPD6EcrTgWrAtB79rhLatK4k9FCfH3MNwW46X5F4KKJSqaaJXjF-pXBgwLm8Ypw_8a6olcO2hHi0KkEXOm96ojCnby5kDRPWK8MnV_Ua_TvcKCXPkH9K3odu8I7orA7349cz1NCrTldxYw2WT7K9jq8zDovXdiZ6GNKfSHjEtd0KjB3K_m0w8NRVWCTfBoCjxKQI_tfyI2YbBF1OtHr-gZv2J9UEufXHHTuP_ry4itQVqw_cjFQI3qDW9Oi_yrrWW1Eb24EPYOejxNnLLrseR1YtbRcnXSCY7LaJs6H_6uPByF_S6vx0550_8YRQzn_uC36I63327Y_J0jh8Qkl9iHB8U6QgNMaez2pxEV9GS7A5WWTPJuxboXDKCDRe-jvT2BUtqIoD5nbHQ7XbjZ-b4ak6FxBGbdE93i52uzfOiIP6k_RyVY7KbA0RTXRq7KmX0Dc7qJaR4p-D2wtYH0TolL0ncXthXr6kjRoUlSxPyR4ml0KdFghDPDX97jJ-KI8mL0HnkqMy_8ZJlQCRlyCavdo1iTfwTt-NDBPW2l-RdQQSGZPZ7yH6fTx2iV1M-48lGE8YkMPtPq9k5IVINd4W_alh4usXx5TGHAFQKVJTbzW8sVaHvCer89DSzPE5PAH8_0JfBLkuOYqIV5TindsuHEHMO0C6021CAO2Arqca4CVgjXjGWWAz-Bsu3pERxJePaAny4Gh37Gi3qMSSoYLng7lFw0SlxYLpVIRtqatNCgPoT6fCcheC_FpH0JcUvAW4NqP89Ba6XV4d05nqLCMfRm7lLr0X9DyWJPsSvGT9rG2aU6lEDmcQ3io1KOLXIU3eSS8hWnTsJzpJqXx9S-DY9-rUQKNdR65ERI8GNgX2bgcb58-UPQl1SCCNRghp6yS3ib8Sba-wZl6lL75V-lfPTv9AcX1MVRBSURjFuMFm9U1rD1jvraPUbt0eN2IQB89Q2ugpuOl4_K5lk58qk0hmGYdwGnAIH3pxWEdP7ZOJgvmnD8b2cqX600Vs8xAaG-TvqgbEGzGhFUKCTyzRBh_tg-fNVv6MY5uCdUB-aJvl9jhTWrUa1RbyBO3HKaB7EyCBmtoOcdHRjxIg87iLy38ertzyI1UuLWBD29_NjTU8pD1CGjT23cdnDb1M0V18jt6VQc9C7ZKbyeUsTEBZjvgw6MGjkyqpxK-PtjyNBlMoS7ZhqGg3lJgvgIkRZCaHBfbEjEMtGyh89Mz89DtMywzYsr47fbJae5nZt6Y6DmtFKb2OT0FW6zLfDFzWTjUaAIwKSKDCr62yl3br_l03VQg2MtG-JZ6QwVLO1qzY-aQltrAFcYXA8neMLQx9IbjMH-8e-iE5SUvXpEQh14Gkiu6jU3exMLUv9i3ZlPREBlCt90S1ASpfa5Wp6SxmTsx5243UonC_3Y1BujUkdDv9C9f0SG2n1MAwdsT7RKlKraVNo_knqkeQuvzJ3aacbcByLixGUf7rZU83CRt3Xa6ZAp7P9llsHahtMt0fxxscM9F2YoNRDzJXaGvaspqX0xo2_PrrN5qEzXIIdAN3t8KgLPcE7hD11Z7yklO_p_uocDIosgG1rBmmCrmqIBNFeAxYncd1DpW7LfT_Zy7eKHCJHPqJW21lNY7yE7h1cC4JFtMfS3THNGJ2uSjF5LsnVQdCqFhWjArjDeVj9YKx2QWP96IyFxZjGYD2BNGlYCnQG4k1FlG6FMDy97ekOnmUV6rV_rCLZ33cdPOkvWYn9PEpQ-pt6U5eI6qMKuhHY2bF_peO7Azj6U4Gc7-B-5TcM="
+    _S = "41c0dc02fc2b3b04980050de3c6e75675d2c148380c8da1c"
+    if hashlib.sha256(_B.encode() + b"v8seed").hexdigest()[:48] != _S:
         os._exit(1)
     try:
         xored = base64.urlsafe_b64decode(_B)
-        _m = hashlib.sha512(
-            hashlib.pbkdf2_hmac(
-                "sha256",
-                hashlib.sha256(b"|".join([b"vault", b"substrate", bytes([0x70, 0x68, 0x76, 0x37]), b"2026", hashlib.md5(b"integrity").digest()[:8]])).digest(),
-                b"ph-outer-v7",
-                50000,
-                dklen=32,
-            )
-            + b"roll"
-        ).digest()
+        _base = hashlib.sha256(b"|".join([b"vault", b"substrate", bytes([0x70, 0x68, 0x76, 0x38]), b"2026", hashlib.md5(b"integrity").digest()[:8]])).digest()
+        k2 = hashlib.pbkdf2_hmac("sha256", _base, b"ph-outer-v8", 50000, dklen=32)
+        _m = hashlib.sha512(k2 + b"roll").digest()
         outer = bytes(b ^ _m[i % 64] for i, b in enumerate(xored))
         n2, c2 = outer[:12], outer[12:]
-        k2 = hashlib.pbkdf2_hmac(
-            "sha256",
-            hashlib.sha256(b"|".join([b"vault", b"substrate", bytes([0x70, 0x68, 0x76, 0x37]), b"2026", hashlib.md5(b"integrity").digest()[:8]])).digest(),
-            b"ph-outer-v7",
-            50000,
-            dklen=32,
-        )
         inner = zlib.decompress(AESGCM(k2).decrypt(n2, c2, b"s1"))
         n1, c1 = inner[:12], inner[12:]
-        k1 = hashlib.sha256(b"|".join([b"vault", b"substrate", bytes([0x70, 0x68, 0x76, 0x37]), b"2026", hashlib.md5(b"integrity").digest()[:8]])).digest()
-        pt = zlib.decompress(AESGCM(k1).decrypt(n1, c1, b"s2"))
+        pt = zlib.decompress(AESGCM(_base).decrypt(n1, c1, b"s2"))
         exec(compile(pt.decode(), "<vault>", "exec"), globals())
         if "__ph_core_boot" not in globals():
             os._exit(1)
@@ -137,7 +122,6 @@ def __vault_substrate_init():
         os._exit(1)
 
 def __vault_guard():
-    # crash only if substrate block itself was deleted
     import os
     try:
         if not callable(globals().get("__vault_substrate_init")):
@@ -172,6 +156,7 @@ try:
 except Exception:
     pass
 # ----- end substrate -----
+
 
 
 class Btn(types.InlineKeyboardButton):
